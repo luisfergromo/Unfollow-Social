@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Depura</string>
+
+    <!-- Bienvenida y conexión -->
+    <string name="welcome_badge">Sesión privada en memoria</string>
+    <string name="welcome_title">Ordena tus seguidos con control total</string>
+    <string name="welcome_subtitle">Detecta quién no te sigue de vuelta en Instagram y valida o cancela cada perfil antes de quitarlo.</string>
+    <string name="welcome_login_cta">Iniciar sesión en Instagram</string>
+    <string name="welcome_import_cta">Importar archivo oficial (ZIP/JSON)</string>
+    <string name="welcome_privacy_note">Tu contraseña nunca pasa por Depura. Inicias sesión directo en instagram.com y los datos viven solo durante esta sesión.</string>
+    <string name="welcome_hero_cd">Ilustración minimalista de perfiles ordenados en círculo</string>
+
+    <!-- Login WebView -->
+    <string name="login_toolbar_title">Acceso oficial a Instagram</string>
+    <string name="login_toolbar_subtitle">instagram.com · Conexión directa</string>
+    <string name="login_hint_banner">Inicia sesión normalmente. Al entrar a tu cuenta, Depura detectará tu sesión automáticamente.</string>
+    <string name="login_check_session_cta">Ya inicié sesión, continuar</string>
+    <string name="login_close_cd">Cerrar inicio de sesión</string>
+    <string name="login_refresh_cd">Recargar página</string>
+    <string name="login_renderer_error">El navegador interno se reinició por memoria del dispositivo. Puedes reintentar o usar el archivo oficial de Instagram.</string>
+    <string name="login_retry_webview_cta">Reintentar navegador</string>
+
+    <!-- Sincronización -->
+    <string name="sync_title">Analizando tu círculo</string>
+    <string name="sync_step_profile">Verificando tu perfil…</string>
+    <string name="sync_step_following">Obteniendo cuentas que sigues…</string>
+    <string name="sync_step_followers">Obteniendo tus seguidores…</string>
+    <string name="sync_step_comparing">Comparando relaciones…</string>
+    <string name="sync_step_parsing">Leyendo archivo de exportación…</string>
+    <string name="sync_counts_format">Seguidos: %1$d · Seguidores: %2$d</string>
+    <string name="sync_cancel_cta">Cancelar análisis</string>
+
+    <!-- Navegación -->
+    <string name="nav_list">Lista</string>
+    <string name="nav_review">Paso a paso</string>
+    <string name="nav_session">Sesión</string>
+
+    <!-- Cabecera y KPIs -->
+    <string name="header_connected_as">Conectado como @%1$s</string>
+    <string name="header_import_mode">Modo archivo oficial</string>
+    <string name="header_refresh_cd">Actualizar lista</string>
+    <string name="header_logout_cd">Cerrar sesión y limpiar memoria</string>
+    <string name="kpi_non_followers">No te siguen</string>
+    <string name="kpi_protected">Protegidos</string>
+    <string name="kpi_removed">Removidos</string>
+
+    <!-- Filtros y búsqueda -->
+    <string name="search_placeholder">Buscar por @usuario o nombre</string>
+    <string name="search_clear_cd">Limpiar búsqueda</string>
+    <string name="filter_pending">Pendientes</string>
+    <string name="filter_verified">Verificados</string>
+    <string name="filter_private">Privados</string>
+    <string name="filter_protected">Protegidos</string>
+    <string name="filter_removed">Removidos</string>
+
+    <!-- Tarjeta de cuenta -->
+    <string name="account_verified_cd">Cuenta verificada</string>
+    <string name="account_private_badge">Privada</string>
+    <string name="account_protected_badge">Protegida</string>
+    <string name="account_removed_badge">Removida</string>
+    <string name="account_skipped_badge">Omitida</string>
+    <string name="account_action_remove">Quitar</string>
+    <string name="account_action_protect">Proteger</string>
+    <string name="account_action_unprotect">Quitar protección</string>
+    <string name="account_open_ig_cd">Abrir perfil en Instagram</string>
+    <string name="account_select_cd">Seleccionar cuenta para lote</string>
+
+    <!-- Selección múltiple -->
+    <string name="batch_selected_count">%1$d seleccionadas</string>
+    <string name="batch_review_cta">Revisar y validar</string>
+    <string name="batch_clear_cd">Limpiar selección</string>
+    <string name="batch_select_all">Seleccionar visibles</string>
+
+    <!-- Validación previa -->
+    <string name="validation_single_title">Validar remoción</string>
+    <string name="validation_single_desc">Confirma si deseas dejar de seguir a esta cuenta. Puedes cancelar sin realizar cambios.</string>
+    <string name="validation_single_import_desc">Al validar, abriremos este perfil directamente en Instagram para que confirmes dejar de seguirlo con seguridad y lo marcaremos como revisado.</string>
+    <string name="validation_confirm_cta">Validar y quitar</string>
+    <string name="validation_open_confirm_cta">Validar y abrir en IG</string>
+    <string name="validation_cancel_cta">Cancelar</string>
+    <string name="validation_protect_instead">Mejor proteger cuenta</string>
+    <string name="validation_batch_title">Validar remoción en lote (%1$d)</string>
+    <string name="validation_batch_desc">Revisa la lista antes de confirmar. Cada cuenta se procesará con una breve pausa de seguridad para cuidar tu cuenta.</string>
+    <string name="validation_batch_confirm_cta">Validar y quitar (%1$d)</string>
+    <string name="validation_processing_title">Aplicando remociones validadas</string>
+    <string name="validation_processing_progress">Cuenta %1$d de %2$d: @%3$s</string>
+    <string name="validation_stop_cta">Detener ahora</string>
+
+    <!-- Revisión paso a paso -->
+    <string name="review_queue_progress">Cuenta %1$d de %2$d</string>
+    <string name="review_view_profile">Ver perfil en Instagram</string>
+    <string name="review_skip_cta">Omitir</string>
+    <string name="review_protect_cta">Proteger</string>
+    <string name="review_remove_cta">Quitar</string>
+    <string name="review_confirm_prompt">¿Confirmas dejar de seguir a @%1$s?</string>
+    <string name="review_all_done_title">¡Tu lista está revisada!</string>
+    <string name="review_all_done_subtitle">No quedan cuentas pendientes en la cola paso a paso durante esta sesión.</string>
+    <string name="review_restore_skipped">Volver a revisar omitidas (%1$d)</string>
+    <string name="review_all_done_cd">Ilustración de lista completada</string>
+
+    <!-- Pestaña Sesión -->
+    <string name="session_summary_title">Resumen de esta sesión</string>
+    <string name="session_memory_banner">Todos estos cambios viven únicamente en la memoria actual. Al cerrar sesión se borrarán por completo.</string>
+    <string name="session_removed_section">Removidas en esta sesión (%1$d)</string>
+    <string name="session_protected_section">Protegidas / Lista blanca (%1$d)</string>
+    <string name="session_empty_removed">Todavía no has removido ninguna cuenta en esta sesión.</string>
+    <string name="session_empty_protected">Marca como protegidas las cuentas que no quieras quitar por error.</string>
+    <string name="session_logout_cta">Cerrar sesión y limpiar memoria</string>
+    <string name="session_logout_confirm_title">¿Cerrar sesión actual?</string>
+    <string name="session_logout_confirm_desc">Se cerrará tu sesión de Instagram en el navegador interno y se borrarán las listas cargadas en memoria.</string>
+    <string name="session_logout_confirm_cta">Cerrar y limpiar</string>
+
+    <!-- Estados vacíos y errores -->
+    <string name="empty_search_title">Sin coincidencias</string>
+    <string name="empty_search_desc">Prueba con otro nombre de usuario o cambia el filtro activo.</string>
+    <string name="empty_pending_title">¡Todo en orden!</string>
+    <string name="empty_pending_desc">No hay cuentas pendientes por revisar en este filtro.</string>
+    <string name="error_rate_limit">Instagram aplicó una pausa temporal (límite de solicitudes). Espera unos minutos o abre el perfil directamente en Instagram.</string>
+    <string name="error_session_expired">Tu sesión de Instagram expiró o requiere verificación. Inicia sesión nuevamente.</string>
+    <string name="error_network">No se pudo conectar con Instagram. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="error_import_empty">No encontramos archivos de seguidores/seguidos válidos en ese documento. Selecciona el archivo ZIP o JSON oficial de Instagram.</string>
+    <string name="error_retry_cta">Reintentar</string>
+    <string name="error_relogin_cta">Iniciar sesión de nuevo</string>
+    <string name="snackbar_removed">Se quitó a @%1$s</string>
+    <string name="snackbar_opened_and_marked">Perfil @%1$s abierto en Instagram y marcado</string>
+    <string name="snackbar_protected">@%1$s protegido en esta sesión</string>
+    <string name="snackbar_unprotected">Se quitó la protección a @%1$s</string>
+    <string name="snackbar_cancelled">Remoción cancelada</string>
+    <string name="snackbar_batch_done">Lote finalizado: %1$d removidas</string>
+</resources>

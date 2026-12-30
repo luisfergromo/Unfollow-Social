@@ -1,0 +1,6 @@
+{
+  "name": "Depura",
+  "description": "Revisa y valida antes de quitar cuentas que no te siguen en Instagram con diseño claro y control en sesión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
